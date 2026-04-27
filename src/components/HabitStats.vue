@@ -35,6 +35,7 @@ const { habits, completedCount, completionRate } = storeToRefs(habitStore)
   font-size: 16px;
   font-weight: 600;
   margin-bottom: 10px;
+  color: #1e293b;
 }
 .stats-grid {
   display: grid;
@@ -50,7 +51,7 @@ const { habits, completedCount, completionRate } = storeToRefs(habitStore)
 }
 .stat-label {
   font-size: 12px;
-  color: #64748b;
+  color: #374151;
   margin-bottom: 4px;
 }
 .stat-value {

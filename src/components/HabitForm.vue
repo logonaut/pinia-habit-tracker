@@ -39,6 +39,7 @@ function handleSubmit() {
   font-size: 16px;
   font-weight: 600;
   margin-bottom: 10px;
+  color: #1e293b;
 }
 .form-row {
   display: flex;

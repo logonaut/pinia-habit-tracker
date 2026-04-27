@@ -36,6 +36,7 @@ const { toggleHabit, removeHabit } = habitStore
   font-size: 16px;
   font-weight: 600;
   margin-bottom: 10px;
+  color: #1e293b;
 }
 .empty-msg {
   color: #888;
@@ -66,6 +67,7 @@ li.completed .habit-name {
   flex: 1;
   cursor: pointer;
   font-size: 14px;
+  color: #1e293b;
 }
 .actions {
   display: flex;
